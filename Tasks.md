@@ -9,13 +9,20 @@ Here is the project 2 of csc-510-NCSU
 | 5.  3 to five implementation milestones, each of which takes version i+1 to a better place| ❌ | N/A|
 | 6.  Note that these milestones have to demonstrate a possible implementation plan, with clear goals.| ❌ | N/A|
 | 7.  Perhaps some milestones will be explored in parallel.| ❌ | N/A|
-| 8.  Boasts your number of test cases(20 test cases per member).| ❌ | N/A|
-# Code
-Here is the project 2 of csc-510-NCSU
+| 8.  Boasts your number of test cases(20 test cases per member_asked on discord).| ❌ | N/A|
+| 9.  Tech logos| ❌ | N/A|
+| 10.  Introduction| ❌ | N/A|
+
+# Repo
+
 | Tasks Name | Complete Status |Owner|
 | :--- | :---: |---: |
-| 1.  | ❌ | N/A|
+| 1.  Every feature should be related to issues, and each issues should have branches| ❌ | N/A |
 | 2.  | ❌ | N/A|
+
+
+
+# Code
 
 
 
