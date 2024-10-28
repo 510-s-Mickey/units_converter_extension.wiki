@@ -45,10 +45,10 @@ Here is the project 2 of csc-510-NCSU
 # Code
 | Tasks Name | Complete Status |Owner|
 | :--- | :---: |---: |
-| 1.  Every feature should be related to issues, and each issues should have branches| ❌ | N/A |
-| 2.  Issues reports| ❌ | N/A|
-| 3.  Docs on wiki| ❌ | N/A|
-
+| 1.  Statistical analysis for hovering a line of numbers| ❌ | N/A |
+| 2.  Statistical analysis for custom function| ❌ | N/A|
+| 3.  Change the background color for color blind people| ❌ | N/A|
+| 4.  Change the language as user want| ❌ | N/A|
 
 
 
