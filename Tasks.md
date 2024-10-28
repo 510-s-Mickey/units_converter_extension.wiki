@@ -38,7 +38,7 @@ Here is the project 2 of csc-510-NCSU
 | 19.  CODE-OF-CONDUCT.md  | ❌ | N/A|
 | 20.  CONTRIBUTING.md  | ❌ | N/A|
 | 21.  Readme contain video  | ❌ | N/A|
-| 22.  Readme contain Badges  | ❌ | N/A|
+| 22.  Readme contain Badges(doi, style checkers, code formatters, syntax checkers, code coverage, automated analysis tools)  | ❌ | N/A|
 
 
 
