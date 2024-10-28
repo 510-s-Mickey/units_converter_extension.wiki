@@ -18,7 +18,27 @@ Here is the project 2 of csc-510-NCSU
 | Tasks Name | Complete Status |Owner|
 | :--- | :---: |---: |
 | 1.  Every feature should be related to issues, and each issues should have branches| ❌ | N/A |
-| 2.  | ❌ | N/A|
+| 2.  Issues reports| ❌ | N/A|
+| 3.  Docs on wiki| ❌ | N/A|
+| 4.  Docs in folder| ❌ | N/A|
+| 5.  Use of version control tool(Question)| ❌ | N/A|
+| 6.  Test cases exist | ❌ | N/A|
+| 7.  Github Action(CI) | ❌ | N/A|
+| 8.  Issues are discussed before they are closed | ❌ | N/A|
+| 9.  Chat channel: exists(Wiki) | ❌ | N/A|
+| 10.  Fail to run some test cases, open an issue | ❌ | N/A|
+| 11.  Evidence that the whole team is using the same tools: everyone can get to all tools and files (Wiki page) | ❌ | N/A|
+| 12.  Everyone participate in the action | ❌ | N/A|
+| 13.  Everyone can run the code successfully | ❌ | N/A|
+| 14.  Evidence of it can run on multiple platform(Phone, website, tablet) | ❌ | N/A|
+| 15.  Everyone should commit very frequently | ❌ | N/A|
+| 16.  Work on .gitignore | ❌ | N/A|
+| 17.  The file INSTALL.md lists how to install the code | ❌ | N/A|
+| 18.  The file LICENSE.md lists rules of usage for this repo | ❌ | N/A|
+| 19.  CODE-OF-CONDUCT.md  | ❌ | N/A|
+| 20.  CONTRIBUTING.md  | ❌ | N/A|
+| 21.  Readme contain video  | ❌ | N/A|
+| 22.  Readme contain Badges  | ❌ | N/A|
 
 
 
