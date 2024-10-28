@@ -43,6 +43,11 @@ Here is the project 2 of csc-510-NCSU
 
 
 # Code
+| Tasks Name | Complete Status |Owner|
+| :--- | :---: |---: |
+| 1.  Every feature should be related to issues, and each issues should have branches| ❌ | N/A |
+| 2.  Issues reports| ❌ | N/A|
+| 3.  Docs on wiki| ❌ | N/A|
 
 
 
