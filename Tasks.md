@@ -52,6 +52,7 @@ Here is the project 2 of csc-510-NCSU
 | 2.  Statistical analysis for custom function| ❌ | N/A|
 | 3.  Change the background color for color blind users| ✅ | Hui Sun|
 | 4.  Change the language as user want| ❌ | N/A|
+| 5.  Health index| ✅ | Zhichao Hou|
 
 
 
