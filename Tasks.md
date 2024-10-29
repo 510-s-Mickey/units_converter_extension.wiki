@@ -42,7 +42,7 @@ Here is the project 2 of csc-510-NCSU
 
 
 
-# Code
+# Code/Features
 | Tasks Name | Complete Status |Owner|
 | :--- | :---: |---: |
 | 1.  Statistical analysis for hovering a line of numbers| ❌ | N/A |
