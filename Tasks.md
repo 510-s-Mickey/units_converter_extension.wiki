@@ -19,16 +19,16 @@ Here is the project 2 of csc-510-NCSU
 
 | Tasks Name | Complete Status |Owner|
 | :--- | :---: |---: |
-| 1.  Every feature should be related to issues, and each issues should have branches| ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun |
-| 2.  Issues reports| ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
-| 3.  Docs on wiki| ❌ |Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 1.  Every feature should be related to issues, and each issues should have branches| ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun |
+| 2.  Issues reports| ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 3.  Docs on wiki| ✅ |Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 4.  Docs in folder| ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 5.  Use of version control tool(Question)| ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 6.  Test cases exist | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 7.  Github Action(CI) | ❌ | N/A|
-| 8.  Issues are discussed before they are closed | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 8.  Issues are discussed before they are closed | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 9.  Chat channel: (Wiki) | ✅ | Hui Sun|
-| 10.  Fail to run some test cases, open an issue | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 10.  Fail to run some test cases, open an issue | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 11.  Evidence that the whole team is using the same tools: everyone can get to all tools and files (Wiki page) | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 12.  Everyone participate in the action | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 13.  Everyone can run the code successfully | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
