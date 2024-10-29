@@ -1,5 +1,7 @@
-# Poster
 Here is the project 2 of csc-510-NCSU
+
+# Poster
+
 | Tasks Name | Complete Status |Owner|
 | :--- | :---: |---: |
 | 1. A screen snaps of the running system | ❌ | N/A|
