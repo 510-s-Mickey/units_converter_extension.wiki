@@ -25,7 +25,7 @@ Here is the project 2 of csc-510-NCSU
 | 6.  Test cases exist | ❌ | N/A|
 | 7.  Github Action(CI) | ❌ | N/A|
 | 8.  Issues are discussed before they are closed | ❌ | N/A|
-| 9.  Chat channel: exists(Wiki) | ❌ | N/A|
+| 9.  Chat channel: (Wiki) | ✅ | Hui Sun|
 | 10.  Fail to run some test cases, open an issue | ❌ | N/A|
 | 11.  Evidence that the whole team is using the same tools: everyone can get to all tools and files (Wiki page) | ❌ | N/A|
 | 12.  Everyone participate in the action | ❌ | N/A|
