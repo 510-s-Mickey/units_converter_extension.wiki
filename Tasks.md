@@ -24,17 +24,17 @@ Here is the project 2 of csc-510-NCSU
 | 3.  Docs on wiki| ✅ |Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 4.  Docs in folder| ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 5.  Use of version control tool(Question)| ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
-| 6.  Test cases exist | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
-| 7.  Github Action(CI) | ❌ | N/A|
+| 6.  Test cases exist | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 7.  Github Action(CI) | ✅ | N/A|
 | 8.  Issues are discussed before they are closed | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 9.  Chat channel: (Wiki) | ✅ | Hui Sun|
 | 10.  Fail to run some test cases, open an issue | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 11.  Evidence that the whole team is using the same tools: everyone can get to all tools and files (Wiki page) | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
-| 12.  Everyone participate in the action | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 12.  Everyone participate in the action | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 13.  Everyone can run the code successfully | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 14.  Evidence of it can run on multiple platform(Phone, website, tablet) | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun |
-| 15.  Everyone should commit very frequently | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
-| 16.  Work on .gitignore | ❌ | N/A|
+| 15.  Everyone should commit very frequently | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 16.  Work on .gitignore | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 17.  The file INSTALL.md lists how to install the code | ❌ | N/A|
 | 18.  The file LICENSE.md lists rules of usage for this repo | ❌ | N/A|
 | 19.  CODE-OF-CONDUCT.md  | ❌ | N/A|
