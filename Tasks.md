@@ -35,10 +35,10 @@ Here is the project 2 of csc-510-NCSU
 | 14.  Evidence of it can run on multiple platform(Phone, website, tablet) | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun |
 | 15.  Everyone should commit very frequently | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 16.  Work on .gitignore | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
-| 17.  The file INSTALL.md lists how to install the code | ❌ | N/A|
-| 18.  The file LICENSE.md lists rules of usage for this repo | ❌ | N/A|
-| 19.  CODE-OF-CONDUCT.md  | ❌ | N/A|
-| 20.  CONTRIBUTING.md  | ❌ | N/A|
+| 17.  The file INSTALL.md lists how to install the code | ✅ | Zhichao Hou|
+| 18.  The file LICENSE.md lists rules of usage for this repo | ✅ | Zhichao Hou|
+| 19.  CODE-OF-CONDUCT.md  | ✅ | Zhichao Hou|
+| 20.  CONTRIBUTING.md  | ✅ | Zhichao Hou|
 | 21.  Readme contain video  | ❌ | N/A|
 | 22.  Readme contain Badges(doi, style checkers, code formatters, syntax checkers, code coverage, automated analysis tools)  | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 
