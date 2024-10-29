@@ -17,18 +17,18 @@ Here is the project 2 of csc-510-NCSU
 
 | Tasks Name | Complete Status |Owner|
 | :--- | :---: |---: |
-| 1.  Every feature should be related to issues, and each issues should have branches| ❌ | N/A |
-| 2.  Issues reports| ❌ | N/A|
-| 3.  Docs on wiki| ❌ | N/A|
-| 4.  Docs in folder| ❌ | N/A|
-| 5.  Use of version control tool(Question)| ❌ | N/A|
-| 6.  Test cases exist | ❌ | N/A|
+| 1.  Every feature should be related to issues, and each issues should have branches| ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun |
+| 2.  Issues reports| ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 3.  Docs on wiki| ❌ |Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 4.  Docs in folder| ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 5.  Use of version control tool(Question)| ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 6.  Test cases exist | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 7.  Github Action(CI) | ❌ | N/A|
-| 8.  Issues are discussed before they are closed | ❌ | N/A|
+| 8.  Issues are discussed before they are closed | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 9.  Chat channel: (Wiki) | ✅ | Hui Sun|
-| 10.  Fail to run some test cases, open an issue | ❌ | N/A|
-| 11.  Evidence that the whole team is using the same tools: everyone can get to all tools and files (Wiki page) | ❌ | N/A|
-| 12.  Everyone participate in the action | ❌ | N/A|
+| 10.  Fail to run some test cases, open an issue | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 11.  Evidence that the whole team is using the same tools: everyone can get to all tools and files (Wiki page) | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 12.  Everyone participate in the action | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 13.  Everyone can run the code successfully | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 14.  Evidence of it can run on multiple platform(Phone, website, tablet) | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun |
 | 15.  Everyone should commit very frequently | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
@@ -38,7 +38,7 @@ Here is the project 2 of csc-510-NCSU
 | 19.  CODE-OF-CONDUCT.md  | ❌ | N/A|
 | 20.  CONTRIBUTING.md  | ❌ | N/A|
 | 21.  Readme contain video  | ❌ | N/A|
-| 22.  Readme contain Badges(doi, style checkers, code formatters, syntax checkers, code coverage, automated analysis tools)  | ❌ | N/A|
+| 22.  Readme contain Badges(doi, style checkers, code formatters, syntax checkers, code coverage, automated analysis tools)  | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 
 
 
