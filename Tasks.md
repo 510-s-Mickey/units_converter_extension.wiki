@@ -14,7 +14,7 @@ Here is the project 2 of csc-510-NCSU
 | 8.  Boasts your number of test cases(20 test cases per member_asked on discord).| ❌ | N/A|
 | 9.  Tech logos| ❌ | N/A|
 | 10.  Introduction| ❌ | N/A|
-
+| 11.  PDF report| ❌ | N/A|
 # Repo
 
 | Tasks Name | Complete Status |Owner|
