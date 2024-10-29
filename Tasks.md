@@ -29,9 +29,9 @@ Here is the project 2 of csc-510-NCSU
 | 10.  Fail to run some test cases, open an issue | ❌ | N/A|
 | 11.  Evidence that the whole team is using the same tools: everyone can get to all tools and files (Wiki page) | ❌ | N/A|
 | 12.  Everyone participate in the action | ❌ | N/A|
-| 13.  Everyone can run the code successfully | ❌ | N/A|
-| 14.  Evidence of it can run on multiple platform(Phone, website, tablet) | ❌ | N/A|
-| 15.  Everyone should commit very frequently | ❌ | N/A|
+| 13.  Everyone can run the code successfully | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 14.  Evidence of it can run on multiple platform(Phone, website, tablet) | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun |
+| 15.  Everyone should commit very frequently | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 16.  Work on .gitignore | ❌ | N/A|
 | 17.  The file INSTALL.md lists how to install the code | ❌ | N/A|
 | 18.  The file LICENSE.md lists rules of usage for this repo | ❌ | N/A|
