@@ -47,12 +47,9 @@ Here is the project 2 of csc-510-NCSU
 # Code/Features
 | Tasks Name | Complete Status |Owner|
 | :--- | :---: |---: |
-| 1.  Statistical analysis for hovering a line of numbers| ❌ | N/A |
 | 1.  Statistical analysis for inputting a line of numbers by users| ✅ | Tingxiang Ji |
-| 2.  Statistical analysis for custom function| ❌ | N/A|
-| 3.  Change the background color for color blind users| ✅ | Hui Sun|
-| 4.  Change the language as user want| ❌ | N/A|
-| 5.  Health index| ✅ | Zhichao Hou|
+| 2.  Change the background color for color blind users| ✅ | Hui Sun|
+| 3.  Health index| ✅ | Zhichao Hou|
 
 
 
