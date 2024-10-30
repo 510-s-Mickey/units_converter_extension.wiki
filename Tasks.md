@@ -32,15 +32,14 @@ Here is the project 2 of csc-510-NCSU
 | 11.  Evidence that the whole team is using the same tools: everyone can get to all tools and files (Wiki page) | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 12.  Everyone participate in the action | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 13.  Everyone can run the code successfully | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
-| 14.  Evidence of it can run on multiple platform(Phone, website, tablet) | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun |
-| 15.  Everyone should commit very frequently | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
-| 16.  Work on .gitignore | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
-| 17.  The file INSTALL.md lists how to install the code | ✅ | Zhichao Hou|
-| 18.  The file LICENSE.md lists rules of usage for this repo | ✅ | Zhichao Hou|
-| 19.  CODE-OF-CONDUCT.md  | ✅ | Zhichao Hou|
-| 20.  CONTRIBUTING.md  | ✅ | Zhichao Hou|
-| 21.  Readme contain video  | ❌ | Hui Sun|
-| 22.  Readme contain Badges(doi, style checkers, code formatters, syntax checkers, code coverage, automated analysis tools)  | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 14.  Everyone should commit very frequently | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 15.  Work on .gitignore | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 16.  The file INSTALL.md lists how to install the code | ✅ | Zhichao Hou|
+| 17.  The file LICENSE.md lists rules of usage for this repo | ✅ | Zhichao Hou|
+| 18.  CODE-OF-CONDUCT.md  | ✅ | Zhichao Hou|
+| 19.  CONTRIBUTING.md  | ✅ | Zhichao Hou|
+| 20.  Readme contain video  | ❌ | Hui Sun|
+| 21.  Readme contain Badges(doi, style checkers, code formatters, syntax checkers, code coverage, automated analysis tools)  | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 
 
 
