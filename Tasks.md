@@ -14,7 +14,7 @@ Here is the project 2 of csc-510-NCSU
 | 8.  Boasts your number of test cases(20 test cases per member_asked on discord).| ✅ | Zhichao Hou|
 | 9.  Tech logos| ✅ | Zhichao Hou|
 | 10.  Introduction| ✅ | Zhichao Hou|
-| 11.  PDF report| ❌ | Zhichao Hou, Tingxiangji, Hui Sun|
+| 11.  PDF report| ✅ | Zhichao Hou, Tingxiangji, Hui Sun|
 # Repo
 
 | Tasks Name | Complete Status |Owner|
@@ -29,7 +29,7 @@ Here is the project 2 of csc-510-NCSU
 | 8.  Issues are discussed before they are closed | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 9.  Chat channel: (Wiki) | ✅ | Hui Sun|
 | 10.  Fail to run some test cases, open an issue | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
-| 11.  Evidence that the whole team is using the same tools: everyone can get to all tools and files (Wiki page) | ❌ | Zhichao Hou, Tingxiang Ji, Hui Sun|
+| 11.  Evidence that the whole team is using the same tools: everyone can get to all tools and files (Wiki page) | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 12.  Everyone participate in the action | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 13.  Everyone can run the code successfully | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
 | 14.  Everyone should commit very frequently | ✅ | Zhichao Hou, Tingxiang Ji, Hui Sun|
