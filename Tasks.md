@@ -14,7 +14,7 @@ Here is the project 2 of csc-510-NCSU
 | 8.  Boasts your number of test cases(20 test cases per member_asked on discord).| ✅ | Zhichao Hou|
 | 9.  Tech logos| ✅ | Zhichao Hou|
 | 10.  Introduction| ✅ | Zhichao Hou|
-| 11.  PDF report| ✅ | Zhichao Hou, Tingxiangji, Hui Sun|
+| 11.  PDF report| ❌ | Zhichao Hou, Tingxiangji, Hui Sun|
 # Repo
 
 | Tasks Name | Complete Status |Owner|
